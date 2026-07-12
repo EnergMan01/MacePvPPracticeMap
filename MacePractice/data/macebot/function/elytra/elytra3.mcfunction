@@ -1,0 +1,1 @@
+setblock -49 156 430 minecraft:redstone_block

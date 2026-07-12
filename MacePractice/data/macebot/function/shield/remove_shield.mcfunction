@@ -1,0 +1,3 @@
+execute as @p[team=Bots,tag=!UsingShield] if items entity @s weapon.mainhand minecraft:shield unless block -38 157 392 minecraft:redstone_block run player @p[team=Bots] hotbar 1
+setblock 15 156 430 redstone_block
+execute as @p[team=Bots,tag=!UsingShield] if items entity @s weapon.mainhand minecraft:shield unless block -38 157 392 minecraft:redstone_block run schedule function macebot:shield/shield2 1s

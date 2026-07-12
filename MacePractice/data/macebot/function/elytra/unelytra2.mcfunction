@@ -1,0 +1,1 @@
+player @p[team=Bots] hotbar 1

@@ -1,0 +1,1 @@
+tellraw @a {"text":"Welcome to energ_man's mace practice map","color":"white","bold":false,"underlined":true}

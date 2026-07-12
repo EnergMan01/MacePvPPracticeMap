@@ -1,0 +1,1 @@
+execute unless entity @s[team=Bots] at @p[team=Bots] if entity @p[distance=..5,team=!Bots] run function macebot:stun_slam/stunslam2
