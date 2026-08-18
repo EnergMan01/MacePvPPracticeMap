@@ -1,5 +1,6 @@
 {
     "values": [
-        "macebot:tick"
+        "macebot:tick",
+        "macebot:bot_settings/hsc_disable"
     ]
 }

@@ -1,0 +1,1 @@
+setblock 17 156 430 minecraft:air

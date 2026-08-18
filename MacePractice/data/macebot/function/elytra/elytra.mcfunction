@@ -7,7 +7,7 @@ execute unless items entity DangerMario armor.chest minecraft:elytra run player 
 execute if entity @a[tag=PearlRecent] run item replace entity @p[team=Bots] armor.chest with minecraft:elytra
 execute if entity @a[tag=PearlRecent] run item replace entity @p[team=Bots] hotbar.5 with minecraft:netherite_chestplate[enchantments={protection:4},minecraft:unbreakable={}]
 
-schedule function macebot:elytra/elytra2 0.3s
+schedule function macebot:elytra/elytra2 0.5s
 schedule function macebot:elytra/elytra4 10t
 schedule function macebot:elytra/elytra5 1.5s
 setblock -47 158 429 minecraft:diamond_block

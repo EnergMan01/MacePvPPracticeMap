@@ -1,0 +1,15 @@
+{
+  "criteria": {
+    "DamageTaken": {
+      "trigger": "minecraft:target_hit",
+      "conditions": {
+        "player": {
+          "team": "Bots"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "other_practice:grapple_practice"
+  }
+}

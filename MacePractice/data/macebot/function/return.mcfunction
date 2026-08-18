@@ -1,7 +1,7 @@
-player @p[team=Bots] disconnect
-tp @p[team=!Bots] -43 156 401 -180 0
 attribute DangerMario minecraft:gravity base set 0.08
 attribute @p[team=Bots] minecraft:jump_strength base set 0.41999998688697815
+player @p[team=Bots] disconnect
+tp @p[team=!Bots] -43 156 401 -180 0
 setblock -46 157 392 air
 schedule clear other_practice:grapple_practice2
 setblock -35 165 429 minecraft:air

@@ -1,0 +1,18 @@
+{
+  "criteria": {
+    "eaten": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "team": "Bots"
+        },
+        "item": {
+          "items": "minecraft:golden_apple"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "macebot:eat_time/eat_time"
+  }
+}

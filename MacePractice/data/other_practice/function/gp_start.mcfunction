@@ -1,3 +1,4 @@
+execute if block -49 158 397 minecraft:lever[powered=true] run title @a actionbar [{"text":"[Debug]: ","color":"yellow"},{"text":"Keep in mind that evaluation resets after you finish this practice","color":"white"}]
 function macebot:spawn/spawn
 
 tellraw @a {"text":"Here you can practice many different techniques such as pearl grappling, grapple stun slams, elytra hitbox stun slams, pearl catches and more"}
@@ -22,5 +23,4 @@ tp @a -38 166 561
 schedule function other_practice:grapple_practice 0.5s
 setblock 2 156 430 minecraft:redstone_block
 
-setblock -35 165 429 minecraft:redstone_block
 effect give @a minecraft:saturation infinite 255 true

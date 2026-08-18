@@ -1,0 +1,1 @@
+tp @p[team=Bots] @p[team=!Bots]

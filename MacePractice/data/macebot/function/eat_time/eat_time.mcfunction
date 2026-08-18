@@ -1,0 +1,1 @@
+schedule function macebot:eat_time/eat_time2 1t
