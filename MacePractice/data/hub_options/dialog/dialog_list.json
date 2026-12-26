@@ -1,0 +1,138 @@
+{
+  "type": "minecraft:dialog_list",
+  "title": "",
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "text": "Choose a preset",
+        "underlined": true
+      }
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": "Setting presets are a preconfigured list of settings to make understanding and using the map easier"
+    },
+    {
+      "type": "minecraft:item",
+      "item": "minecraft:green_concrete",
+      "description": {
+        "text": "Easiest",
+        "color": "green",
+        "click_event": {
+          "action": "show_dialog",
+          "dialog": "hub_options:easy"
+        },
+        "hover_event": {
+          "action": "show_text",
+          "value": {
+            "text": "The preset where the bot fights at its weakest: HT5",
+            "color": "green"
+          }
+        }
+      },
+      "show_decorations": false,
+      "show_tooltip": false,
+      "height": 20
+    },
+    {
+      "type": "minecraft:item",
+      "item": "minecraft:yellow_concrete",
+      "description": {
+        "text": "Medium",
+        "color": "yellow",
+        "click_event": {
+          "action": "show_dialog",
+          "dialog": "hub_options:medium"
+        },
+        "hover_event": {
+          "action": "show_text",
+          "value": {
+            "text": "The preset where the bot fights at medium strength: LT4-HT4",
+            "color": "yellow"
+          }
+        }
+      },
+      "show_decorations": false,
+      "show_tooltip": false,
+      "height": 20
+    },
+    {
+      "type": "minecraft:item",
+      "item": "minecraft:red_concrete",
+      "description": {
+        "text": "Hardest",
+        "color": "red",
+        "click_event": {
+          "action": "show_dialog",
+          "dialog": "hub_options:hardest"
+        },
+        "hover_event": {
+          "action": "show_text",
+          "value": {
+            "text": "The preset where the bot fights at its strongest: HT3-LT3",
+            "color": "red"
+          }
+        }
+      },
+      "show_decorations": false,
+      "show_tooltip": false,
+      "height": 20
+    },
+    {
+      "type": "minecraft:item",
+      "item": "minecraft:shield",
+      "description": {
+        "text": "Shield Practice",
+        "color": "#87491d",
+        "click_event": {
+          "action": "show_dialog",
+          "dialog": "hub_options:shield_practice"
+        },
+        "hover_event": {
+          "action": "show_text",
+          "value": {
+            "text": "Makes the bot hold up a shield with quick qd, good for practicing stun slams",
+            "color": "#87491d"
+          }
+        }
+      },
+      "show_decorations": false,
+      "show_tooltip": false,
+      "height": 20
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": "To configure your own settings or create your own presets, enable More Settings:"
+    },
+    {
+      "type": "minecraft:item",
+      "item": "minecraft:command_block",
+      "description": {
+        "contents": {
+          "text": "More Settings",
+          "bold": true,
+          "click_event": {
+            "action": "run_command",
+            "command": "trigger more_settings add 1"
+          },
+          "hover_event": {
+            "action": "show_text",
+            "value": "Allows you to configure all of the settings yourself instead of being limited by presets"
+          }
+        }
+      },
+      "height": 20
+    }
+  ],
+  "inputs": [],
+  "can_close_with_escape": true,
+  "after_action": "close",
+  "pause": false,
+  "exit_action": {
+    "label": "Exit",
+    "width": 220
+  },
+  "button_width": 85,
+  "dialogs": []
+}

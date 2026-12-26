@@ -1,0 +1,44 @@
+{
+  "type": "minecraft:multi_action",
+  "title": "Evaluation",
+  "body": {
+    "type": "minecraft:plain_message",
+    "contents": "To change, view or find out more about evaluation in this map, pick one of the following:\n\n\n"
+  },
+  "exit_action": {
+    "label": "Exit"
+  },
+  "actions": [
+    {
+      "label": {
+        "text": "Ground Fight Evaluation"
+      },
+      "width": 175,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger gf_eval add 1"
+      }
+    },
+    {
+      "label": {
+        "text": "Stun Slam Evaluation"
+      },
+      "width": 175,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger ss_eval add 1"
+      }
+    },
+    {
+      "label": {
+        "text": "Reset All Evaluation",
+        "color": "gray"
+      },
+      "width": 125,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger reset_eval add 1"
+      }
+    }
+  ]
+}

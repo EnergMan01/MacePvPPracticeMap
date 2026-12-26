@@ -1,0 +1,45 @@
+{
+  "type": "minecraft:multi_action",
+  "title": "",
+  "external_title": "Easy",
+  "body": {
+    "type": "minecraft:plain_message",
+    "contents": {
+      "text": "This is a setting preset for the bot to play at easy difficulty",
+      "color": "green"
+    }
+  },
+  "pause": false,
+  "exit_action": {
+    "label": {
+      "text": "Back",
+      "color": "green"
+    },
+    "action": {
+      "type": "minecraft:show_dialog",
+      "dialog": "hub_options:dialog_list"
+    }
+  },
+  "actions": [
+    {
+      "label": {
+        "text": "Show settings",
+        "color": "green"
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger easy_show_settings add 1"
+      }
+    },
+    {
+      "label": {
+        "text": "Select",
+        "color": "green"
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger easy_select add 1"
+      }
+    }
+  ]
+}

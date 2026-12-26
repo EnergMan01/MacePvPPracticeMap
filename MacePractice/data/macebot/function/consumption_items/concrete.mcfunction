@@ -1,0 +1,1 @@
+setblock -25 163 411 minecraft:diamond_block

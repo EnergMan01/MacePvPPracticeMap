@@ -1,0 +1,45 @@
+{
+  "type": "minecraft:multi_action",
+  "title": "",
+  "external_title": "Medium",
+  "body": {
+    "type": "minecraft:plain_message",
+    "contents": {
+      "text": "This is a setting preset for the bot to play at medium difficulty",
+      "color": "yellow"
+    }
+  },
+  "pause": false,
+  "exit_action": {
+    "label": {
+      "text": "Back",
+      "color": "yellow"
+    },
+    "action": {
+      "type": "minecraft:show_dialog",
+      "dialog": "hub_options:dialog_list"
+    }
+  },
+  "actions": [
+    {
+      "label": {
+        "text": "Show settings",
+        "color": "yellow"
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger medium_show_settings add 1"
+      }
+    },
+    {
+      "label": {
+        "text": "Select",
+        "color": "yellow"
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger medium_select add 1"
+      }
+    }
+  ]
+}

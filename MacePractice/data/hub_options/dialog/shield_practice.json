@@ -1,0 +1,45 @@
+{
+  "type": "minecraft:multi_action",
+  "title": "",
+  "external_title": "shield_practice",
+  "body": {
+    "type": "minecraft:plain_message",
+    "contents": {
+      "text": "Makes the bot hold up a shield with quick qd, good for practicing stun slams",
+      "color": "#87491d"
+    }
+  },
+  "pause": false,
+  "exit_action": {
+    "label": {
+      "text": "Back",
+      "color": "#87491d"
+    },
+    "action": {
+      "type": "minecraft:show_dialog",
+      "dialog": "hub_options:dialog_list"
+    }
+  },
+  "actions": [
+    {
+      "label": {
+        "text": "Show settings",
+        "color": "#87491d"
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger shield_practice_show_settings add 1"
+      }
+    },
+    {
+      "label": {
+        "text": "Select",
+        "color": "#87491d"
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger shield_practice_select add 1"
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "condition": "minecraft:all_of",
+  "terms": [
+    {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "minecraft:type_specific/player": {
+          "looking_at": {
+            "minecraft:entity_tags": {
+              "any_of": [],
+              "all_of": [
+                "AnchorPercentages",
+                "EvalExitButton"
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
+}

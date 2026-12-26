@@ -1,6 +1,7 @@
 {
     "values": [
         "macebot:tick",
-        "macebot:bot_settings/hsc_disable"
+        "macebot:bot_settings/hsc_disable",
+        "hub_options:tick"
     ]
 }

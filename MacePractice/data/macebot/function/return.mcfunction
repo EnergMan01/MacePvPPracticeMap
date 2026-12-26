@@ -1,4 +1,4 @@
-attribute DangerMario minecraft:gravity base set 0.08
+attribute @p[team=Bots] minecraft:gravity base set 0.08
 attribute @p[team=Bots] minecraft:jump_strength base set 0.41999998688697815
 player @p[team=Bots] disconnect
 tp @p[team=!Bots] -43 156 401 -180 0
@@ -18,6 +18,8 @@ effect give @a minecraft:saturation 3 255 true
 effect give @a minecraft:regeneration 3 255 true
 gamemode adventure @p[team=!Bots]
 tag @a remove PCC
+setblock -34 159 400 minecraft:redstone_block
+setblock -79 156 430 air
 
 setblock -45 156 431 air
 data merge block -36 156 429 {auto:1b}

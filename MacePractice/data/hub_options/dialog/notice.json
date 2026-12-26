@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:multi_action",
+  "title": "Notice",
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "text": "To select another preset, you must first deselect the current one\n\n\n\n\n\n\n\n\n",
+        "bold": true
+      }
+    }
+  ],
+  "can_close_with_escape": true,
+  "actions": [
+    {
+      "label": "Cancel",
+      "action": {
+        "type": "minecraft:run_command",
+        "id": "",
+        "command": "trigger nothing add 1"
+      }
+    },
+    {
+      "label": "Ok",
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger select_new_preset add 1"
+      }
+    }
+  ]
+}

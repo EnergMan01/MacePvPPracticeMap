@@ -1,0 +1,3 @@
+execute positioned -49.70 159.00 405.70 unless entity @n[distance=..2,type=minecraft:text_display,team=!MoreSettings] as @a[team=LessSettings] run dialog show @s hub_options:dialog_list
+execute positioned -49.70 159.00 405.70 unless entity @n[distance=..2,type=minecraft:text_display,team=!MoreSettings] as @a[team=MoreSettings] run dialog show @s hub_options:dialog_list2
+execute positioned -49.70 159.00 405.70 if entity @n[distance=..2,type=minecraft:text_display,team=!MoreSettings] run dialog show @a hub_options:notice

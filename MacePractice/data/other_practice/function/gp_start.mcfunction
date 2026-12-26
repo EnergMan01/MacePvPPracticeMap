@@ -15,7 +15,7 @@ setblock -43 158 405 minecraft:lever[facing=north,powered=true]
 setblock -50 158 401 lever[facing=east,powered=true]
 setblock -47 157 429 minecraft:air
 setblock -50 158 403 lever[powered=true,facing=east]
-setblock -36 158 402 minecraft:lever[powered=false,facing=west]
+setblock -49 160 402 minecraft:lever[powered=false,facing=east]
 setblock -24 157 430 minecraft:redstone_block
 
 fill -1 156 430 1 156 430 redstone_block

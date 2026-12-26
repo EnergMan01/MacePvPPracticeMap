@@ -1,0 +1,19 @@
+{
+  "criteria": {
+    "eaten": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:white_concrete",
+            "minecraft:red_concrete",
+            "minecraft:blue_concrete"
+          ]
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "macebot:consumption_items/concrete"
+  }
+}

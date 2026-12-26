@@ -43,3 +43,4 @@ particle electric_spark ~ ~ ~ 0.3 0.3 0.3 3 90
 playsound block.amethyst_block.break master @a ~ ~ ~ 1 1 0
 tellraw @a {"text":"Repaired Inventory","color":"dark_aqua"}
 data merge block -79 156 429 {auto:1b}
+setblock -79 156 430 air

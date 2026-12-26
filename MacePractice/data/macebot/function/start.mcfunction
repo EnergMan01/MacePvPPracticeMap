@@ -1,9 +1,9 @@
-execute if block -36 158 402 lever[powered=true] run setblock -36 157 393 minecraft:redstone_block
-execute if block -39 158 405 lever[powered=true] run setblock -73 156 430 minecraft:redstone_block
+execute if block -50 160 402 lever[powered=true] run setblock -36 157 393 minecraft:redstone_block
+execute unless block -39 158 406 respawn_anchor[charges=0] run setblock -73 156 430 minecraft:redstone_block
 execute if block -40 158 405 lever[powered=true] run setblock -49 156 430 minecraft:redstone_block
 execute if block -40 158 405 lever[powered=true] run setblock -45 156 430 minecraft:redstone_block
 execute if block -41 158 405 lever[powered=true] run setblock -38 156 430 minecraft:redstone_block
-execute if block -42 158 405 lever[powered=true] run setblock -55 156 430 minecraft:redstone_block
+execute unless block -42 158 406 respawn_anchor[charges=0] run setblock -55 156 430 minecraft:redstone_block
 execute if block -43 158 405 lever[powered=true] run setblock -24 157 430 minecraft:redstone_block
 execute if block -45 158 405 lever[powered=true] run setblock -52 156 430 minecraft:redstone_block
 execute if block -45 158 405 lever[powered=true] run setblock -54 157 429 minecraft:redstone_block

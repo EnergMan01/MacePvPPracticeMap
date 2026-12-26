@@ -1,0 +1,1 @@
+$data merge entity @n[tag=AnchorPercentages$(int)] {start_interpolation:0,interpolation_duration:4,transformation:{left_rotation:[0.0f,0.0f,0.0f,1.0f],right_rotation:[0.0f,0.0f,0.0f,1.0f],scale:[0.5f,0.5f,0.0625f],translation:[-0.25f,-0.25f,-0.0315f]}}

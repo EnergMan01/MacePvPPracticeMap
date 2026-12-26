@@ -1,3 +1,7 @@
-execute if block -48 158 405 lever[powered=true] run scoreboard players set temp HSC_Powered 1
-execute if block -48 158 405 lever[powered=false] run scoreboard players set temp HSC_Powered 0
-schedule function macebot:bot_settings/hsc_enable 2t
+fill -42 158 405 -38 158 405 lever[facing=north]
+fill -46 158 405 -47 158 405 lever[facing=north]
+
+setblock -42 158 405 air
+setblock -39 158 405 air
+
+setblock -50 164 396 air

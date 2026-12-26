@@ -1,0 +1,45 @@
+{
+  "type": "minecraft:multi_action",
+  "title": "",
+  "external_title": "Hardest",
+  "body": {
+    "type": "minecraft:plain_message",
+    "contents": {
+      "text": "This is a setting preset for the bot to play at its hardest difficulty",
+      "color": "red"
+    }
+  },
+  "pause": false,
+  "exit_action": {
+    "label": {
+      "text": "Back",
+      "color": "red"
+    },
+    "action": {
+      "type": "minecraft:show_dialog",
+      "dialog": "hub_options:dialog_list"
+    }
+  },
+  "actions": [
+    {
+      "label": {
+        "text": "Show settings",
+        "color": "red"
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger hardest_show_settings add 1"
+      }
+    },
+    {
+      "label": {
+        "text": "Select",
+        "color": "red"
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger hardest_select add 1"
+      }
+    }
+  ]
+}
