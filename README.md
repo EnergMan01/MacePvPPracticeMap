@@ -8,9 +8,9 @@
 - Qucik shield cooldown and a constant shield holding option (for stun slamming practice)
 - and more!
 ### Each of which are toggleable in the map.
-I also may be adding more features in the future.
+I also will be adding more features in the future.
 
 # Requires herobot mod: https://modrinth.com/mod/herobot
 
 
-_The map has currently only been tested on 1.21.11_
+_The newest version of the map is currently at 26.2_
