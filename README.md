@@ -10,7 +10,7 @@
 ### Each of which are toggleable in the map.
 I also will be adding more features in the future.
 
-# Requires herobot mod: https://modrinth.com/mod/herobot
+## Requires herobot mod: https://modrinth.com/mod/herobot. The mod hasn't been updated to 26.2 yet on modrinth, however it has been updated on the creator's github: https://github.com/HerobaneNair/HeRoBot. You can either build it yourself if you want to be sure it's safe or download it from the attached jar in the release.
 
 
 _The newest version of the map is currently at 26.2_
